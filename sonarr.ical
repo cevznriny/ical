@@ -4,85 +4,13 @@ PRODID:-//github.com/ical-org/ical.net//NONSGML ical.net 4.0//EN
 VERSION:2.0
 X-WR-CALNAME:Sonarr TV Schedule
 BEGIN:VEVENT
-CATEGORIES:Apple TV
-DESCRIPTION:Amanda and Pryce start training for the US Open. Facing pressu
- re\, Santi makes a personnel change.
-DTEND:20261126T023300Z
-DTSTAMP:20261203T021100Z
-DTSTART:20261126T020000Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Stick - 2x05 - Go Time!
-UID:NzbDrone_episode_40974
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Comedy Central
-DESCRIPTION:When mysterious power outages strike South America\, the towns
- people fear Chinese cyberattacks.
-DTEND:20261126T032200Z
-DTSTAMP:20261203T021100Z
-DTSTART:20261126T030000Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:South Park - 29x06 - City Endings
-UID:NzbDrone_episode_41049
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Comedy Central
-DESCRIPTION:Beavis and Butt-Head find a bottle of beer and struggle to ope
- n it.
-DTEND:20261126T034000Z
-DTSTAMP:20261203T021100Z
-DTSTART:20261126T033000Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Mike Judge's Beavis and Butt-Head - 4x15 - Bottle of Beer
-UID:NzbDrone_episode_45099
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Comedy Central
-DESCRIPTION:Middle-aged Butt-Head abandons Beavis on a country road and Be
- avis starts a new life.
-DTEND:20261126T034000Z
-DTSTAMP:20261203T021100Z
-DTSTART:20261126T033000Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Mike Judge's Beavis and Butt-Head - 4x16 - Put Down
-UID:NzbDrone_episode_45100
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Comedy Central
-DESCRIPTION:Middle-aged Beavis decides to get his own place and moves into
-  a bounce house.
-DTEND:20261126T034000Z
-DTSTAMP:20261203T021100Z
-DTSTART:20261126T033000Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Mike Judge's Beavis and Butt-Head - 4x17 - Beavis Moves Out
-UID:NzbDrone_episode_45101
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Comedy Central
-DESCRIPTION:Beavis gets a tortilla chip removed from his throat\, revealin
- g his real voice\, and the girls at school begin to notice.
-DTEND:20261126T034000Z
-DTSTAMP:20261203T021100Z
-DTSTART:20261126T033000Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Mike Judge's Beavis and Butt-Head - 4x18 - Bold New Voice
-UID:NzbDrone_episode_45102
-END:VEVENT
-BEGIN:VEVENT
 CATEGORIES:Disney+
 DESCRIPTION:The new prophecy divides our heroes. The quest team of demigod
  s and hunters head to Washington D.C. and find themselves hunted by new f
  oes. Percy makes a perilous vow to protect a bold young demigod. Annabeth
   takes on the weight of the world.
 DTEND:20261127T174100Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261127T170000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -98,7 +26,7 @@ DESCRIPTION:Percy protects his questmates by leading them to the Junkyard
  forbidden children of the Great Prophecy. The quest team suffers an unima
  ginable loss.
 DTEND:20261127T182200Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261127T174100Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -112,7 +40,7 @@ DESCRIPTION:But the adventure isn't over yet\, as stormy golf brings an un
  expected refuge\, before Bill turns the spotlight on Tom and the pair ref
  lect on how far they've come.
 DTEND:20261127T202900Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261127T200000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -125,7 +53,7 @@ DESCRIPTION:Alexander Armstrong hosts \, with guest panellists actor and c
  omedian Chris McCausland and journalist Cindy Yu joining team captains Ia
  n Hislop and Paul Merton as they delve into the news.
 DTEND:20261127T220000Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261127T213000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -139,7 +67,7 @@ DESCRIPTION:Four-time Oscar nominee Willem Dafoe\, Slow Horses star Jack L
  owden\, Strictly judge Shirley Ballas\, and comedian and actor Jack White
  hall join Graham on his sofa. With music from Sienna Spiro.
 DTEND:20261127T231900Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261127T223000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -152,7 +80,7 @@ DESCRIPTION:A journey into the last great frontier on earth\, the deep. It
   was once considered empty\, but now\, thanks to new technology\, we know
   life thrives there in astonishing abundance.
 DTEND:20261129T205800Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261129T200000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -165,7 +93,7 @@ DESCRIPTION:When Chief Wiggum learns his son Ralph is a martial arts prodi
  gy\, he scrambles to find money to pay for lessons. Luckily Bart is there
   to help with a scheme to sell stolen sports merchandise.
 DTEND:20261130T012400Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261130T010000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -179,7 +107,7 @@ DESCRIPTION:Larry tries to figure out a way forward after discovering the
  f between Bertha and Agnes intensifies\, while George’s continued deterio
  ration draws the wrong kind of attention.
 DTEND:20261130T025500Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261130T020000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -190,9 +118,9 @@ BEGIN:VEVENT
 CATEGORIES:Apple TV
 DESCRIPTION:After some turbulence\, Santi starts to spiral. Pryce works on
   his mental game. Mitts gets a surprise visitor.
-DTEND:20261203T023300Z
-DTSTAMP:20261203T021100Z
-DTSTART:20261203T020000Z
+DTEND:20261202T053300Z
+DTSTAMP:20261204T021103Z
+DTSTART:20261202T050000Z
 SEQUENCE:0
 STATUS:CONFIRMED
 SUMMARY:Stick - 2x06 - Jung and the Restless
@@ -200,32 +128,32 @@ UID:NzbDrone_episode_40975
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Comedy Central
-DESCRIPTION:After being ordered to go to A.A.\, middle-aged Beavis and But
- t-Head try to drink before every meeting.
+DESCRIPTION:Middle-aged Beavis and Butt-Head try to recapture the magic wi
+ th their high school crushes\, Lolita and Tanqueray.
 DTEND:20261203T034000Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261203T033000Z
 SEQUENCE:0
 STATUS:TENTATIVE
-SUMMARY:Mike Judge's Beavis and Butt-Head - 4x19 - Court Mandated A.A.
-UID:NzbDrone_episode_45103
+SUMMARY:Mike Judge's Beavis and Butt-Head - 4x19 - Old Flames
+UID:NzbDrone_episode_45626
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Comedy Central
-DESCRIPTION:Beavis and Butt-Head learn about Wall Street and try to make t
- rades.
+DESCRIPTION:Beavis and Butt-Head remain home during a hurricane because th
+ ey misunderstand what mandatory evacuation means.
 DTEND:20261203T035000Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261203T034000Z
 SEQUENCE:0
 STATUS:TENTATIVE
-SUMMARY:Mike Judge's Beavis and Butt-Head - 4x20 - Dumbasses of Wall Street
-UID:NzbDrone_episode_45104
+SUMMARY:Mike Judge's Beavis and Butt-Head - 4x20 - Rescue 69-1-1
+UID:NzbDrone_episode_45627
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Disney+
 DTEND:20261204T174100Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261204T170000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -235,7 +163,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Disney+
 DTEND:20261204T182200Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261204T174100Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -250,7 +178,7 @@ DESCRIPTION:Katherine Ryan hosts\, with guest panellists presenter\, produ
  n joining team captains Ian Hislop and Paul Merton as they delve into the
   news.
 DTEND:20261204T220000Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261204T213000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -264,7 +192,7 @@ DESCRIPTION:Oscar-winning director Danny Boyle\, double Oscar nominee Sama
  ntha Morton\, double Emmy winner Matthew Rhys\, and comedian and author M
  iranda Hart join Graham on his sofa. With music from Ashe.
 DTEND:20261204T231900Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261204T223000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -275,7 +203,7 @@ BEGIN:VEVENT
 CATEGORIES:NBC
 DESCRIPTION:Amanda Seyfried hosts\, and Don Toliver performs.
 DTEND:20261206T053600Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261206T043000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -288,7 +216,7 @@ DESCRIPTION:The ocean faces unprecedented challenges\, but solutions are w
  ithin reach. Meet the scientists\, conservationists and innovators using 
  new technology to help marine life recover.
 DTEND:20261206T205800Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261206T200000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -303,7 +231,7 @@ DESCRIPTION:Bart and Milhouse crash a bar mitzvah in tuxes and discover th
  me a major performer for babies. This leads to an invitation to a baby en
  tertainment festival in Texas.
 DTEND:20261207T012400Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261207T010000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -313,7 +241,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:HBO
 DTEND:20261207T025500Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261207T020000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -324,9 +252,9 @@ BEGIN:VEVENT
 CATEGORIES:Apple TV
 DESCRIPTION:The gang is all together for Amber-Lynn’s wedding\, where old 
  grudges emerge and new flames are lit.
-DTEND:20261210T023300Z
-DTSTAMP:20261203T021100Z
-DTSTART:20261210T020000Z
+DTEND:20261209T053300Z
+DTSTAMP:20261204T021103Z
+DTSTART:20261209T050000Z
 SEQUENCE:0
 STATUS:TENTATIVE
 SUMMARY:Stick - 2x07 - Bogey Nights
@@ -334,32 +262,32 @@ UID:NzbDrone_episode_40976
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Comedy Central
-DESCRIPTION:Middle-aged Beavis and Butt-Head try to recapture the magic wi
- th their high school crushes\, Lolita and Tanqueray.
+DESCRIPTION:After being ordered to go to A.A.\, middle-aged Beavis and But
+ t-Head try to drink before every meeting.
 DTEND:20261210T034000Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261210T033000Z
 SEQUENCE:0
 STATUS:TENTATIVE
-SUMMARY:Mike Judge's Beavis and Butt-Head - 4x21 - Old Flames
+SUMMARY:Mike Judge's Beavis and Butt-Head - 4x21 - Court Mandated A.A.
 UID:NzbDrone_episode_45105
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Comedy Central
-DESCRIPTION:Beavis and Butt-Head remain home during a hurricane because th
- ey misunderstand what mandatory evacuation means.
+DESCRIPTION:Beavis and Butt-Head learn about Wall Street and try to make t
+ rades.
 DTEND:20261210T035000Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261210T034000Z
 SEQUENCE:0
 STATUS:TENTATIVE
-SUMMARY:Mike Judge's Beavis and Butt-Head - 4x22 - Rescue 69-1-1
+SUMMARY:Mike Judge's Beavis and Butt-Head - 4x22 - Dumbasses of Wall Street
 UID:NzbDrone_episode_45106
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Disney+
 DTEND:20261211T174100Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261211T170000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -370,7 +298,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Disney+
 DTEND:20261211T182200Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261211T174100Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -384,7 +312,7 @@ DESCRIPTION:Another fantastic guest hosts\, with guests comedian and actor
   Ross Noble\, and playwright and producer Lucy Prebble joining team capta
  ins Ian Hislop and Paul Merton as they delve into the news.
 DTEND:20261211T220000Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261211T213000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -396,7 +324,7 @@ CATEGORIES:BBC One
 DESCRIPTION:Timothée Chalamet\, Paul Rudd\, Pedro Pascal and Katherine Par
  kinson join Graham on his sofa. With music from Paloma Faith.
 DTEND:20261211T231900Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261211T223000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -407,7 +335,7 @@ BEGIN:VEVENT
 CATEGORIES:NBC
 DESCRIPTION:Robert De Niro hosts\, and Slayyyter performs.
 DTEND:20261213T053600Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261213T043000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -422,7 +350,7 @@ DESCRIPTION:In the far-distant future (or maybe it's the past? -- it doesn
   and Lisa engage in a life-or-death battle to determine who will be Homer
  's heir.
 DTEND:20261214T012400Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261214T010000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -432,7 +360,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:HBO
 DTEND:20261214T025500Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261214T020000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -441,9 +369,9 @@ UID:NzbDrone_episode_45142
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Apple TV
-DTEND:20261217T023300Z
-DTSTAMP:20261203T021100Z
-DTSTART:20261217T020000Z
+DTEND:20261216T053300Z
+DTSTAMP:20261204T021103Z
+DTSTART:20261216T050000Z
 SEQUENCE:0
 STATUS:TENTATIVE
 SUMMARY:Stick - 2x08 - Fast Greens Do Not Hold
@@ -455,7 +383,7 @@ DESCRIPTION:Smart Beavis and Smart Butt-Head are tasked with conquering Ea
  rth but accidentally enlarge Normal Beavis to a monstrous size\, unleashi
  ng Cornholio on Highland.
 DTEND:20261217T034000Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261217T033000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -469,7 +397,7 @@ DESCRIPTION:Smart Beavis and Smart Butt-Head are tasked with conquering Ea
  rth but accidentally enlarge Normal Beavis to a monstrous size\, unleashi
  ng Cornholio on Highland.
 DTEND:20261217T035000Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261217T034000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -483,7 +411,7 @@ DESCRIPTION:The mighty Dwayne 'The Rock' Johnson\, comedians and actors Ke
  vin Hart and Jack Black\, and BAFTA-winning star Suranne Jones join Graha
  m on his sofa.
 DTEND:20261218T231900Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261218T223000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -494,7 +422,7 @@ BEGIN:VEVENT
 CATEGORIES:NBC
 DESCRIPTION:Timothée Chalamet hosts\, and Charli xcx performs.
 DTEND:20261220T053600Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261220T043000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -503,8 +431,12 @@ UID:NzbDrone_episode_41550
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:FOX
+DESCRIPTION:Fresh out of jail and down on his luck\, Fat Tony goes legit a
+ nd becomes a "Cultural Sensitivity Consultant" for a mafia movie shooting
+  in Springfield. But will he take his new position seriously\, or go "mob
+ " with power?
 DTEND:20261221T012400Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261221T010000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -514,7 +446,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:HBO
 DTEND:20261221T025500Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261221T020000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -523,9 +455,9 @@ UID:NzbDrone_episode_45143
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Apple TV
-DTEND:20261224T023300Z
-DTSTAMP:20261203T021100Z
-DTSTART:20261224T020000Z
+DTEND:20261223T053300Z
+DTSTAMP:20261204T021103Z
+DTSTART:20261223T050000Z
 SEQUENCE:0
 STATUS:TENTATIVE
 SUMMARY:Stick - 2x09 - Let'er Rip
@@ -534,11 +466,21 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:FOX
 DTEND:20261228T012400Z
-DTSTAMP:20261203T021100Z
+DTSTAMP:20261204T021103Z
 DTSTART:20261228T010000Z
 SEQUENCE:0
 STATUS:TENTATIVE
 SUMMARY:The Simpsons - 38x13 - Lock\, Stock and One Stupid Narrator
 UID:NzbDrone_episode_45088
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Apple TV
+DTEND:20261230T053300Z
+DTSTAMP:20261204T021103Z
+DTSTART:20261230T050000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Stick - 2x10 - Like Nobody's Watching
+UID:NzbDrone_episode_43307
 END:VEVENT
 END:VCALENDAR
