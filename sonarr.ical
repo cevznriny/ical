@@ -4,64 +4,10 @@ PRODID:-//github.com/ical-org/ical.net//NONSGML ical.net 4.0//EN
 VERSION:2.0
 X-WR-CALNAME:Sonarr TV Schedule
 BEGIN:VEVENT
-CATEGORIES:Disney+
-DESCRIPTION:In their grief\, Thalia and Percy find common ground as they h
- ead west on the Colorado River. As the quest team enters into Zeus's doma
- in\, Thalia is forced to make a dangerous promise to save her peers. Anna
- beth receives unlikely support from a compromised friend.
-DTEND:20261204T174100Z
-DTSTAMP:20261211T021100Z
-DTSTART:20261204T170000Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Percy Jackson and the Olympians - 3x05 - I Have a Dam Problem
-UID:NzbDrone_episode_45552
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Disney+
-DESCRIPTION:The quest divides our heroes as they arrive in San Francisco.
-DTEND:20261204T182200Z
-DTSTAMP:20261211T021100Z
-DTSTART:20261204T174100Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Percy Jackson and the Olympians - 3x06 - I Wrestle Santa's Evil Tw
- in
-UID:NzbDrone_episode_45553
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:BBC One
-DESCRIPTION:Katherine Ryan hosts\, with guest panellists presenter\, produ
- cer and novelist Richard Osman\, and journalist and presenter Cathy Newma
- n joining team captains Ian Hislop and Paul Merton as they delve into the
-  news.
-DTEND:20261204T220000Z
-DTSTAMP:20261211T021100Z
-DTSTART:20261204T213000Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Have I Got News for You - 72x09 - Katherine Ryan\, Richard Osman a
- nd Cathy Newman
-UID:NzbDrone_episode_44485
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:BBC One
-DESCRIPTION:Oscar-winning director Danny Boyle\, double Oscar nominee Sama
- ntha Morton\, double Emmy winner Matthew Rhys\, and comedian and author M
- iranda Hart join Graham on his sofa. With music from Ashe.
-DTEND:20261204T231900Z
-DTSTAMP:20261211T021100Z
-DTSTART:20261204T223000Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:The Graham Norton Show - 34x11 - Episode 11
-UID:NzbDrone_episode_45467
-END:VEVENT
-BEGIN:VEVENT
 CATEGORIES:NBC
 DESCRIPTION:Amanda Seyfried hosts\, and Don Toliver performs.
 DTEND:20261206T053600Z
-DTSTAMP:20261211T021100Z
+DTSTAMP:20261212T021100Z
 DTSTART:20261206T043000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -74,7 +20,7 @@ DESCRIPTION:The ocean faces unprecedented challenges\, but solutions are w
  ithin reach. Meet the scientists\, conservationists and innovators using 
  new technology to help marine life recover.
 DTEND:20261206T205800Z
-DTSTAMP:20261211T021100Z
+DTSTAMP:20261212T021100Z
 DTSTART:20261206T200000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -89,7 +35,7 @@ DESCRIPTION:Bart and Milhouse crash a bar mitzvah in tuxes and discover th
  me a major performer for babies. This leads to an invitation to a baby en
  tertainment festival in Texas.
 DTEND:20261207T012400Z
-DTSTAMP:20261211T021100Z
+DTSTAMP:20261212T021100Z
 DTSTART:20261207T010000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -101,7 +47,7 @@ CATEGORIES:HBO
 DESCRIPTION:Bertha and Larry take charge of George's business troubles\, M
  arian weighs her options\, and Peggy meets William's Newport friends.
 DTEND:20261207T025500Z
-DTSTAMP:20261211T021100Z
+DTSTAMP:20261212T021100Z
 DTSTART:20261207T020000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -113,7 +59,7 @@ CATEGORIES:Apple TV
 DESCRIPTION:The gang is all together for Amber-Lynn’s wedding\, where old 
  grudges emerge and new flames are lit.
 DTEND:20261209T053300Z
-DTSTAMP:20261211T021100Z
+DTSTAMP:20261212T021100Z
 DTSTART:20261209T050000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -125,7 +71,7 @@ CATEGORIES:Comedy Central
 DESCRIPTION:After being ordered to go to A.A.\, middle-aged Beavis and But
  t-Head try to drink before every meeting.
 DTEND:20261210T034000Z
-DTSTAMP:20261211T021100Z
+DTSTAMP:20261212T021100Z
 DTSTART:20261210T033000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -137,7 +83,7 @@ CATEGORIES:Comedy Central
 DESCRIPTION:Beavis and Butt-Head learn about Wall Street and try to make t
  rades.
 DTEND:20261210T035000Z
-DTSTAMP:20261211T021100Z
+DTSTAMP:20261212T021100Z
 DTSTART:20261210T034000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -145,37 +91,15 @@ SUMMARY:Mike Judge's Beavis and Butt-Head - 4x22 - Dumbasses of Wall Street
 UID:NzbDrone_episode_45106
 END:VEVENT
 BEGIN:VEVENT
-CATEGORIES:Disney+
-DTEND:20261211T174100Z
-DTSTAMP:20261211T021100Z
-DTSTART:20261211T170000Z
-SEQUENCE:0
-STATUS:TENTATIVE
-SUMMARY:Percy Jackson and the Olympians - 3x07 - I Put on a Few Million Ex
- tra Pounds
-UID:NzbDrone_episode_45554
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Disney+
-DTEND:20261211T182200Z
-DTSTAMP:20261211T021100Z
-DTSTART:20261211T174100Z
-SEQUENCE:0
-STATUS:TENTATIVE
-SUMMARY:Percy Jackson and the Olympians - 3x08 - The Gods Vote How to Kill
-  Us
-UID:NzbDrone_episode_45555
-END:VEVENT
-BEGIN:VEVENT
 CATEGORIES:BBC One
 DESCRIPTION:Martin Clunes hosts with Paul Merton\, Ian Hislop and guests c
  omedian and actor Ross Noble and playwright and producer Lucy Prebble as 
  they delve into the news.
 DTEND:20261211T220000Z
-DTSTAMP:20261211T021100Z
+DTSTAMP:20261212T021100Z
 DTSTART:20261211T213000Z
 SEQUENCE:0
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 SUMMARY:Have I Got News for You - 72x10 - Martin Clunes\, Ross Noble and L
  ucy Prebble
 UID:NzbDrone_episode_44486
@@ -185,10 +109,10 @@ CATEGORIES:BBC One
 DESCRIPTION:Timothée Chalamet\, Paul Rudd\, Pedro Pascal and Katherine Par
  kinson join Graham on his sofa. With music from Paloma Faith.
 DTEND:20261211T231900Z
-DTSTAMP:20261211T021100Z
+DTSTAMP:20261212T021100Z
 DTSTART:20261211T223000Z
 SEQUENCE:0
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 SUMMARY:The Graham Norton Show - 34x12 - Episode 12
 UID:NzbDrone_episode_45529
 END:VEVENT
@@ -196,7 +120,7 @@ BEGIN:VEVENT
 CATEGORIES:NBC
 DESCRIPTION:Robert De Niro hosts\, and Slayyyter performs.
 DTEND:20261213T053600Z
-DTSTAMP:20261211T021100Z
+DTSTAMP:20261212T021100Z
 DTSTART:20261213T043000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -211,7 +135,7 @@ DESCRIPTION:In the far-distant future (or maybe it's the past? -- it doesn
   and Lisa engage in a life-or-death battle to determine who will be Homer
  's heir.
 DTEND:20261214T012400Z
-DTSTAMP:20261211T021100Z
+DTSTAMP:20261212T021100Z
 DTSTART:20261214T010000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -221,7 +145,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:HBO
 DTEND:20261214T025500Z
-DTSTAMP:20261211T021100Z
+DTSTAMP:20261212T021100Z
 DTSTART:20261214T020000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -233,7 +157,7 @@ CATEGORIES:Apple TV
 DESCRIPTION:Pryce digs deep into his childhood memories\, hoping to unpack
   what’s been holding him back.
 DTEND:20261216T053300Z
-DTSTAMP:20261211T021100Z
+DTSTAMP:20261212T021100Z
 DTSTART:20261216T050000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -246,7 +170,7 @@ DESCRIPTION:Smart Beavis and Smart Butt-Head are tasked with conquering Ea
  rth but accidentally enlarge Normal Beavis to a monstrous size\, unleashi
  ng Cornholio on Highland.
 DTEND:20261217T034000Z
-DTSTAMP:20261211T021100Z
+DTSTAMP:20261212T021100Z
 DTSTART:20261217T033000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -260,7 +184,7 @@ DESCRIPTION:Smart Beavis and Smart Butt-Head are tasked with conquering Ea
  rth but accidentally enlarge Normal Beavis to a monstrous size\, unleashi
  ng Cornholio on Highland.
 DTEND:20261217T035000Z
-DTSTAMP:20261211T021100Z
+DTSTAMP:20261212T021100Z
 DTSTART:20261217T034000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -274,7 +198,7 @@ DESCRIPTION:The mighty Dwayne 'The Rock' Johnson\, comedians and actors Ke
  vin Hart and Jack Black\, and BAFTA-winning star Suranne Jones join Graha
  m on his sofa.
 DTEND:20261218T231900Z
-DTSTAMP:20261211T021100Z
+DTSTAMP:20261212T021100Z
 DTSTART:20261218T223000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -285,7 +209,7 @@ BEGIN:VEVENT
 CATEGORIES:NBC
 DESCRIPTION:Timothée Chalamet hosts\, and Charli xcx performs.
 DTEND:20261220T053600Z
-DTSTAMP:20261211T021100Z
+DTSTAMP:20261212T021100Z
 DTSTART:20261220T043000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -299,7 +223,7 @@ DESCRIPTION:Fresh out of jail and down on his luck\, Fat Tony goes legit a
   in Springfield. But will he take his new position seriously\, or go "mob
  " with power?
 DTEND:20261221T012400Z
-DTSTAMP:20261211T021100Z
+DTSTAMP:20261212T021100Z
 DTSTART:20261221T010000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -309,7 +233,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:HBO
 DTEND:20261221T025500Z
-DTSTAMP:20261211T021100Z
+DTSTAMP:20261212T021100Z
 DTSTART:20261221T020000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -319,7 +243,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Apple TV
 DTEND:20261223T053300Z
-DTSTAMP:20261211T021100Z
+DTSTAMP:20261212T021100Z
 DTSTART:20261223T050000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -332,7 +256,7 @@ DESCRIPTION:One school. One scam. And one principal way over his head. Hom
  er Simpson brings you the needlessly convoluted story of... LOCK\, STOCK 
  AND ONE STUPID NARRATOR!
 DTEND:20261228T012400Z
-DTSTAMP:20261211T021100Z
+DTSTAMP:20261212T021100Z
 DTSTART:20261228T010000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -342,7 +266,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Apple TV
 DTEND:20261230T053300Z
-DTSTAMP:20261211T021100Z
+DTSTAMP:20261212T021100Z
 DTSTART:20261230T050000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -355,7 +279,7 @@ DESCRIPTION:Star of stage and screen Andrew Scott\, Emmy-winning star of T
  he Crown Claire Foy\, Northern Irish actor Jamie Dornan\, and actress and
   comedian Michelle de Swarte join Graham on his sofa.
 DTEND:20261231T231900Z
-DTSTAMP:20261211T021100Z
+DTSTAMP:20261212T021100Z
 DTSTART:20261231T223000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -365,7 +289,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:FOX
 DTEND:20270104T012400Z
-DTSTAMP:20261211T021100Z
+DTSTAMP:20261212T021100Z
 DTSTART:20270104T010000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -375,11 +299,24 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:FOX
 DTEND:20270104T014800Z
-DTSTAMP:20261211T021100Z
+DTSTAMP:20261212T021100Z
 DTSTART:20270104T012400Z
 SEQUENCE:0
 STATUS:TENTATIVE
 SUMMARY:The Simpsons - 38x15 - Lenny Goes Squiggy
 UID:NzbDrone_episode_45090
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:BBC One
+DESCRIPTION:Actor and comedian Hugh Laurie\, BAFTA-winning star Thandiwe N
+ ewton\, and actress and writer Daisy Haggard join Graham on his sofa. Wit
+ h music from Lulu.
+DTEND:20270108T231900Z
+DTSTAMP:20261212T021100Z
+DTSTART:20270108T223000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:The Graham Norton Show - 34x15 - Episode 15
+UID:NzbDrone_episode_45652
 END:VEVENT
 END:VCALENDAR
