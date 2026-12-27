@@ -7,7 +7,7 @@ BEGIN:VEVENT
 CATEGORIES:NBC
 DESCRIPTION:Timothée Chalamet hosts\, and Charli xcx performs.
 DTEND:20261220T053600Z
-DTSTAMP:20261226T021100Z
+DTSTAMP:20261227T021100Z
 DTSTART:20261220T043000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -21,7 +21,7 @@ DESCRIPTION:Fresh out of jail and down on his luck\, Fat Tony goes legit a
   in Springfield. But will he take his new position seriously\, or go "mob
  " with power?
 DTEND:20261221T012400Z
-DTSTAMP:20261226T021100Z
+DTSTAMP:20261227T021100Z
 DTSTART:20261221T010000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -33,7 +33,7 @@ CATEGORIES:HBO
 DESCRIPTION:George gets John Rockefeller's attention\, Peggy frets over he
  r choices\, and Marian's absence throws the two households into disarray.
 DTEND:20261221T025500Z
-DTSTAMP:20261226T021100Z
+DTSTAMP:20261227T021100Z
 DTSTART:20261221T020000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -45,7 +45,7 @@ CATEGORIES:Apple TV
 DESCRIPTION:As the US Open tees off\, Santi gets new representation and Pr
  yce tries to stick with the plan.
 DTEND:20261223T053300Z
-DTSTAMP:20261226T021100Z
+DTSTAMP:20261227T021100Z
 DTSTART:20261223T050000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -58,7 +58,7 @@ DESCRIPTION:One school. One scam. And one principal way over his head. Hom
  er Simpson brings you the needlessly convoluted story of... LOCK\, STOCK 
  AND ONE STUPID NARRATOR!
 DTEND:20261228T012400Z
-DTSTAMP:20261226T021100Z
+DTSTAMP:20261227T021100Z
 DTSTART:20261228T010000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -70,7 +70,7 @@ CATEGORIES:Apple TV
 DESCRIPTION:Paired together in the final round with millions at stake\, Sa
  nti and Pryce put on a show.
 DTEND:20261230T053300Z
-DTSTAMP:20261226T021100Z
+DTSTAMP:20261227T021100Z
 DTSTART:20261230T050000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -83,7 +83,7 @@ DESCRIPTION:Star of stage and screen Andrew Scott\, Emmy-winning star of T
  he Crown Claire Foy\, Northern Irish actor Jamie Dornan\, and actress and
   comedian Michelle de Swarte join Graham on his sofa.
 DTEND:20261231T231900Z
-DTSTAMP:20261226T021100Z
+DTSTAMP:20261227T021100Z
 DTSTART:20261231T223000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -96,7 +96,7 @@ DESCRIPTION:Rob Brydon hosts the award-winning comedy panel show. Team cap
  tains Lee Mack and David Mitchell are joined by guest panellists Joe Wilk
  inson\, Harry Aikines-Aryeetey\, Kelly Cates and Donna Preston.
 DTEND:20270108T205900Z
-DTSTAMP:20261226T021100Z
+DTSTAMP:20261227T021100Z
 DTSTART:20270108T203000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -109,7 +109,7 @@ DESCRIPTION:Actor and comedian Hugh Laurie\, actor and activist Michael Sh
  een\, actress and writer Daisy Haggard and boxing champion Anthony Joshua
   join Graham on his sofa. With music from Lulu.
 DTEND:20270108T231900Z
-DTSTAMP:20261226T021100Z
+DTSTAMP:20261227T021100Z
 DTSTART:20270108T223000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -122,7 +122,7 @@ DESCRIPTION:Great Scot Ewan McGregor\, double Oscar nominee Jesse Eisenber
  g\, Brit actor Callum Turner and Hotel Rwanda star Sophie Okonedo join Gr
  aham on his sofa. With music from Lainey Wilson.
 DTEND:20270115T231900Z
-DTSTAMP:20261226T021100Z
+DTSTAMP:20261227T021100Z
 DTSTART:20270115T223000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -132,11 +132,21 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Sky One
 DTEND:20270116T225800Z
-DTSTAMP:20261226T021100Z
+DTSTAMP:20261227T021100Z
 DTSTART:20270116T220000Z
 SEQUENCE:0
 STATUS:TENTATIVE
 SUMMARY:Saturday Night Live UK - 2x07 - TBA
 UID:NzbDrone_episode_45124
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Sky One
+DTEND:20270123T225800Z
+DTSTAMP:20261227T021100Z
+DTSTART:20270123T220000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Saturday Night Live UK - 2x08 - TBA
+UID:NzbDrone_episode_45125
 END:VEVENT
 END:VCALENDAR
