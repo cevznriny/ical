@@ -9,7 +9,7 @@ DESCRIPTION:One school. One scam. And one principal way over his head. Hom
  er Simpson brings you the needlessly convoluted story of... LOCK\, STOCK 
  AND ONE STUPID NARRATOR!
 DTEND:20261228T012400Z
-DTSTAMP:20261231T021100Z
+DTSTAMP:20270101T021100Z
 DTSTART:20261228T010000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -21,7 +21,7 @@ CATEGORIES:Apple TV
 DESCRIPTION:Paired together in the final round with millions at stake\, Sa
  nti and Pryce put on a show.
 DTEND:20261230T053300Z
-DTSTAMP:20261231T021100Z
+DTSTAMP:20270101T021100Z
 DTSTART:20261230T050000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -34,7 +34,7 @@ DESCRIPTION:Star of stage and screen Andrew Scott\, Emmy-winning star of T
  he Crown Claire Foy\, Northern Irish actor Jamie Dornan\, and actress and
   comedian Michelle de Swarte join Graham on his sofa.
 DTEND:20261231T231900Z
-DTSTAMP:20261231T021100Z
+DTSTAMP:20270101T021100Z
 DTSTART:20261231T223000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -46,7 +46,7 @@ CATEGORIES:BBC Two
 DESCRIPTION:The fabulous Maisie Adam introduces comedians Pierre Novellie 
  and Li Jin Hao to the stage.
 DTEND:20270105T223300Z
-DTSTAMP:20261231T021100Z
+DTSTAMP:20270101T021100Z
 DTSTART:20270105T220000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -59,7 +59,7 @@ DESCRIPTION:Rob Brydon hosts the award-winning comedy panel show. Team cap
  tains Lee Mack and David Mitchell are joined by guest panellists Joe Wilk
  inson\, Harry Aikines-Aryeetey\, Kelly Cates and Donna Preston.
 DTEND:20270108T205900Z
-DTSTAMP:20261231T021100Z
+DTSTAMP:20270101T021100Z
 DTSTART:20270108T203000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -67,12 +67,27 @@ SUMMARY:Would I Lie to You? - 20x01 - Episode 1
 UID:NzbDrone_episode_45739
 END:VEVENT
 BEGIN:VEVENT
+CATEGORIES:Channel 4
+DESCRIPTION:Jimmy Carr hosts as Jon Richardson and Sophie Willan take on R
+ ob Beckett and Judi Love in the classic words-and-numbers quiz\, while Jo
+ sh Jones and Paddy Young join Countdown regulars Susie Dent and Rachel Ri
+ ley
+DTEND:20270108T214600Z
+DTSTAMP:20270101T021100Z
+DTSTART:20270108T210000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:8 Out of 10 Cats Does Countdown - 31x01 - Jon Richardson & Sophie 
+ Willan\, Rob Beckett & Judi Love\, Josh Jones & Paddy Young
+UID:NzbDrone_episode_45815
+END:VEVENT
+BEGIN:VEVENT
 CATEGORIES:BBC One
 DESCRIPTION:Actor and comedian Hugh Laurie\, actor and activist Michael Sh
  een\, actress and writer Daisy Haggard and boxing champion Anthony Joshua
   join Graham on his sofa. With music from Lulu.
 DTEND:20270108T231900Z
-DTSTAMP:20261231T021100Z
+DTSTAMP:20270101T021100Z
 DTSTART:20270108T223000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -84,7 +99,7 @@ CATEGORIES:BBC Two
 DESCRIPTION:The fabulous Phil Wang introduces comedians Paddy Young and Am
  y Gledhill to the stage.
 DTEND:20270112T223300Z
-DTSTAMP:20261231T021100Z
+DTSTAMP:20270101T021100Z
 DTSTART:20270112T220000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -93,11 +108,24 @@ UID:NzbDrone_episode_45813
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:BBC One
+DESCRIPTION:Rob Brydon hosts the award-winning comedy panel show. Team cap
+ tains Lee Mack and David Mitchell are joined by guest panellists Tim Vine
+ \, Amy Dowden\, Fatiha El-Ghorri and Tom Read Wilson.
+DTEND:20270115T205900Z
+DTSTAMP:20270101T021100Z
+DTSTART:20270115T203000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Would I Lie to You? - 20x02 - Episode 2
+UID:NzbDrone_episode_45816
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:BBC One
 DESCRIPTION:Great Scot Ewan McGregor\, double Oscar nominee Jesse Eisenber
  g\, Brit actor Callum Turner and Hotel Rwanda star Sophie Okonedo join Gr
  aham on his sofa. With music from Lainey Wilson.
 DTEND:20270115T231900Z
-DTSTAMP:20261231T021100Z
+DTSTAMP:20270101T021100Z
 DTSTART:20270115T223000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -107,7 +135,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Sky One
 DTEND:20270116T225800Z
-DTSTAMP:20261231T021100Z
+DTSTAMP:20270101T021100Z
 DTSTART:20270116T220000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -117,7 +145,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Sky One
 DTEND:20270123T225800Z
-DTSTAMP:20261231T021100Z
+DTSTAMP:20270101T021100Z
 DTSTART:20270123T220000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -127,7 +155,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:NBC
 DTEND:20270124T053600Z
-DTSTAMP:20261231T021100Z
+DTSTAMP:20270101T021100Z
 DTSTART:20270124T043000Z
 SEQUENCE:0
 STATUS:TENTATIVE
